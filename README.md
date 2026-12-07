@@ -360,13 +360,4 @@ Always verify important news and information using reliable sources.
 
 ---
 
-## 👨‍💻 Author
-
-**Mohamed Ayman**
-
-- GitHub: [MohamedAymanDev](https://github.com/MohamedAymanDev)
-- LinkedIn: [Mohamed Ayman](https://www.linkedin.com/in/mohamed010ayman/)
-
----
-
 ⭐ If you find this project useful, consider giving it a star!
